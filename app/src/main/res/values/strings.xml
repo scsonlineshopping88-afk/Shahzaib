@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Android Camera Pro</string>
+    <string name="cd_shutter_button">Capture photo or toggle video recording</string>
+    <string name="cd_gallery_button">Open media gallery</string>
+    <string name="cd_switch_camera">Switch front and back camera</string>
+    <string name="cd_flash_toggle">Cycle flash mode</string>
+    <string name="cd_timer_toggle">Cycle self-timer</string>
+    <string name="cd_grid_toggle">Toggle composition grid and level</string>
+    <string name="cd_pro_controls">Toggle manual pro controls</string>
+    <string name="cd_hardware_info">View detected camera hardware capabilities</string>
+    <string name="cd_share_media">Share media</string>
+    <string name="cd_delete_media">Delete media</string>
+    <string name="cd_exif_info">View EXIF metadata</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="permission_camera_title">Camera Access Required</string>
+    <string name="permission_camera_body">Android Camera Pro works 100% offline on your device and needs camera access to preview and capture photos and videos.</string>
+    <string name="permission_grant">Grant Camera Access</string>
+</resources>

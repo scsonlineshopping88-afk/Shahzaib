@@ -1,0 +1,6 @@
+{
+  "name": "Android Camera Pro",
+  "description": "Professional offline DSLR-style camera app with hardware-detected zoom up to 100X, 4K video, manual controls, and full EXIF metadata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
